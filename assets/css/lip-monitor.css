@@ -139,3 +139,36 @@
 @media (max-width:360px){
   .care{ grid-template-columns:1fr; }
 }
+
+/* photos & stickers -------------------------------------- */
+.sticker{ position:absolute; pointer-events:none; width:92px; height:92px; object-fit:contain; z-index:2; }
+.lhero__photo{ position:relative; max-width:300px; margin:0 auto 26px; }
+.lhero__photo > img:first-child{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:150px 150px 18px 18px; box-shadow:0 10px 26px rgba(150,120,70,.18); }
+.sticker--hero{ right:-26px; bottom:-18px; }
+.pricebox{ position:relative; }
+.sticker--price{ right:-8px; top:-36px; width:84px; height:84px; }
+
+.lcase{ position:relative; background:var(--cream); }
+.case{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+.case figure{ margin:0; }
+.case img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:10px; }
+.case figcaption{ text-align:center; font-family:var(--serif); font-size:12.5px; color:var(--gold); margin-top:6px; }
+.case__note{ font-size:11.5px; color:var(--ink-mute); margin-top:10px; text-align:center; }
+.cream{ display:flex; gap:14px; align-items:center; margin-top:28px; padding:14px; background:#fff; border:1px solid var(--line); border-radius:14px; }
+.cream__photo{ margin:0; flex:none; width:38%; }
+.cream__photo img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:10px; }
+.cream__title{ font-family:var(--serif); font-weight:600; font-size:14px; margin-bottom:4px; line-height:1.6; }
+.cream__text p:last-child{ font-size:12.5px; color:var(--ink-soft); }
+.sticker--case{ right:8px; top:8px; width:70px; height:70px; }
+
+.ltherapist{ background:var(--cream-warm); }
+.ltherapist__body{ display:flex; gap:16px; align-items:flex-start; }
+.ltherapist__photo{ position:relative; margin:0; flex:none; width:36%; }
+.ltherapist__photo > img:first-child{ width:100%; border-radius:12px; }
+.sticker--therapist{ left:-14px; bottom:-14px; width:64px; height:64px; }
+.ltherapist__text{ font-size:12.5px; line-height:1.95; }
+.ltherapist__text p + p{ margin-top:.7em; }
+.ltherapist__name{ text-align:right; margin-top:16px; font-family:var(--serif); font-size:16px; }
+.ltherapist__name span{ display:block; font-family:var(--script); font-size:17px; color:var(--gold); }
+
+.sticker--closing{ position:relative; display:block; width:84px; height:84px; margin:0 auto 6px; }
