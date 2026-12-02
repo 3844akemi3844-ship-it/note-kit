@@ -73,7 +73,7 @@ p.edit{ margin-top:14px; }
 
 /* staff */
 .staff__photo{ max-width:360px; margin:0 auto 24px; }
-.staff__photo img{ width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center 25%; border-radius:14px; }
+.staff__photo img{ width:100%; aspect-ratio:1/1; object-fit:cover; object-position:55% 30%; border-radius:14px; }
 .quote{ font-family:var(--serif); font-size:clamp(17px,5vw,20px); font-weight:600; text-align:center; color:var(--btn); padding:6px 0; }
 .sign{ text-align:right; font-family:var(--serif); font-size:17px; margin-top:22px; }
 
