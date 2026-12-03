@@ -151,3 +151,4 @@ p.edit{ margin-top:14px; }
 .steps__free p + p{ margin-top:.6em; }
 .steps__free h3{ margin-bottom:2px; }
 .cost p + p{ margin-top:.8em; } .h2{ text-wrap:balance; }
+.time strong{ color:var(--btn); font-size:17px; }
