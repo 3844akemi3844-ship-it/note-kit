@@ -180,3 +180,7 @@ p.edit{ margin-top:14px; }
 .optional__main strong{ font-size:20px; color:var(--btn); }
 .optional__sub{ font-size:15px; margin-top:2px; }
 .price__must{ font-size:clamp(14.5px,4.2vw,16.5px); }
+
+.price__pay{ margin-top:14px; padding:12px; background:var(--rose-beige); border-radius:10px; font-size:15px; text-align:left; }
+.price__pay strong{ color:var(--btn); }
+.precheck{ text-align:center; font-size:15px; margin-top:16px; padding:12px; background:#fff; border:1px dashed var(--btn); border-radius:10px; }
