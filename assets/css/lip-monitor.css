@@ -154,3 +154,7 @@ p.edit{ margin-top:14px; }
 .time strong{ color:var(--btn); font-size:17px; }
 .salon__map{ display:inline-block; margin-top:14px; padding:10px 24px; border:1px solid var(--btn); border-radius:999px; color:var(--btn); font-weight:500; font-size:15px; background:#fff; }
 
+.faq__ul{ padding:0 8px 18px 34px; font-size:15.5px; }
+.faq__ul li{ position:relative; padding-left:1em; margin-top:4px; }
+.faq__ul li::before{ content:"・"; position:absolute; left:-.2em; }
+.faq details p:has(+ .faq__ul){ padding-bottom:6px; }
