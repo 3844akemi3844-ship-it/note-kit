@@ -169,3 +169,5 @@ p.edit{ margin-top:14px; }
 .photo--hero img{ object-position:center; }
 .photo--scene{ flex:none; width:36%; aspect-ratio:1/1; border-radius:10px; overflow:hidden; }
 .photo--scene .slot__tag{ font-size:10px; padding:0 6px; left:4px; top:4px; }
+.btn--sub{ background:#fff; color:var(--btn); border:2px solid var(--btn); box-shadow:none; margin-top:12px; }
+.btn--sub:hover{ background:var(--rose-beige); }
