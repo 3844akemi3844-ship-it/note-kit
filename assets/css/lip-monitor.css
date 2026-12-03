@@ -158,3 +158,6 @@ p.edit{ margin-top:14px; }
 .faq__ul li{ position:relative; padding-left:1em; margin-top:4px; }
 .faq__ul li::before{ content:"・"; position:absolute; left:-.2em; }
 .faq details p:has(+ .faq__ul){ padding-bottom:6px; }
+.price__sub{ font-size:15px; margin-top:12px; color:#2f3a48; }
+.price__must{ padding:14px 8px 4px; }
+.fee th{ width:auto; }
