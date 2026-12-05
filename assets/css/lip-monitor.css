@@ -291,3 +291,5 @@ p.edit{ margin-top:14px; }
 .puchi__main{ font-family:var(--serif); font-weight:600; font-size:clamp(20px,6vw,26px); line-height:1.7; color:var(--text); }
 .puchi__main span{ display:inline-block; font-size:1.28em; color:var(--btn); border-bottom:2px solid var(--pink); line-height:1.35; padding:0 .15em; }
 .staff__photo{ margin-top:0; }
+.price__pay p span:last-child{ text-align:left; line-height:1.7; }
+.price__pay .nb{ display:inline-block; }
