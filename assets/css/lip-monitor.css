@@ -206,3 +206,6 @@ p.edit{ margin-top:14px; }
 .scene h3,.scene p{ text-wrap:balance; line-break:strict; }
 .photo--scene{ width:32%; }
 @media (max-width:340px){ .scene{ gap:10px; padding:10px; } .scene h3{ font-size:14.5px; } .scene p{ font-size:13.5px; } }
+
+.steps p{ text-wrap:pretty; line-break:strict; }
+.price__pay p + p{ margin-top:8px; padding-top:8px; border-top:1px solid #fff; }
