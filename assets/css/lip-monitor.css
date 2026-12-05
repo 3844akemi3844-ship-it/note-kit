@@ -50,7 +50,7 @@ p.edit{ margin-top:14px; }
 /* hero */
 .hero{ text-align:center; padding:40px 22px 48px; background:linear-gradient(180deg,var(--rose-beige) 0,#fff 70%); }
 .hero__place{ font-size:14px; letter-spacing:.14em; color:#4d5968; margin-bottom:14px; }
-.hero__title{ font-family:var(--serif); font-weight:600; font-size:clamp(25px,7.6vw,34px); line-height:1.55; letter-spacing:.04em; margin-bottom:22px; }
+.hero__title{ font-family:var(--serif); font-weight:600; font-size:clamp(19px,6.1vw,32px); line-height:1.6; letter-spacing:.04em; margin-bottom:22px; }
 .slot--hero{ aspect-ratio:4/5; max-width:320px; margin:0 auto 22px; border-radius:160px 160px 14px 14px; }
 .hero__sub{ font-size:15.5px; margin-bottom:14px; }
 .hero__sub strong{ display:block; font-family:var(--serif); font-size:clamp(18px,5.4vw,21px); font-weight:600; color:var(--btn); margin-top:4px; }
