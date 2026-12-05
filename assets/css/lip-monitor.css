@@ -203,3 +203,6 @@ p.edit{ margin-top:14px; }
 .why__title{ font-family:var(--serif); font-weight:600; font-size:17px; color:var(--btn); text-align:center; margin-bottom:8px; }
 .why li{ position:relative; padding-left:1.1em; font-size:15.5px; margin-top:4px; }
 .why li::before{ content:"・"; position:absolute; left:-.1em; color:var(--btn); }
+.scene h3,.scene p{ text-wrap:balance; line-break:strict; }
+.photo--scene{ width:32%; }
+@media (max-width:340px){ .scene{ gap:10px; padding:10px; } .scene h3{ font-size:14.5px; } .scene p{ font-size:13.5px; } }
