@@ -217,3 +217,10 @@ p.edit{ margin-top:14px; }
 .steps li.steps__label::before,.steps li.steps__label::after{ display:none; }
 .steps__label span{ display:inline-block; padding:2px 16px; background:var(--rose-beige); color:var(--btn); border-radius:999px; font-weight:700; font-size:14px; }
 .steps li:nth-child(2)::before{ top:36px; bottom:-6px; }
+
+.pic{ margin:0; }
+.pic img{ width:100%; display:block; border-radius:12px; }
+.pic--portrait{ max-width:290px; margin:26px auto 0; }
+.pic--step{ margin-top:10px; }
+.pic--wide{ max-width:420px; margin:0 auto 24px; }
+.pic--footer{ margin-bottom:18px; }
