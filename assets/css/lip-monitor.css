@@ -293,3 +293,10 @@ p.edit{ margin-top:14px; }
 .staff__photo{ margin-top:0; }
 .price__pay p span:last-child{ text-align:left; line-height:1.7; }
 .price__pay .nb{ display:inline-block; }
+
+/* プチタイトルを目立たせる */
+.puchi{ margin:0 -8px 26px; }
+.puchi__top{ margin-bottom:14px; }
+.puchi__top span{ display:inline-block; background:var(--btn); color:#fff; font-weight:700; font-size:clamp(13px,3.9vw,16px); letter-spacing:.06em; padding:7px 18px; border-radius:999px; box-shadow:0 4px 12px rgba(52,80,110,.22); }
+.puchi__main{ font-size:clamp(21px,6.4vw,28px); }
+.puchi__main span{ font-size:1.4em; color:var(--btn); border-bottom:0; padding:0 .2em; line-height:1.4; background:linear-gradient(transparent 52%, var(--pink) 52%, var(--pink) 92%, transparent 92%); }
