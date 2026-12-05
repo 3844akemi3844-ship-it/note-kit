@@ -251,3 +251,25 @@ p.edit{ margin-top:14px; }
 .note--c{ text-align:center; }
 .mech h3{ min-height:0; }
 .pic--product{ margin-top:22px; }
+
+/* アイコン */
+.ico{ width:24px; height:24px; flex:none; }
+.stepico{ display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; margin-right:8px; vertical-align:middle; border-radius:50%; background:var(--rose-beige); color:var(--btn); }
+.stepico .ico{ width:18px; height:18px; }
+.steps h3{ display:flex; align-items:center; }
+.dose{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:18px; }
+.dose__item{ background:#fff; border:1px solid var(--pink); border-radius:14px; padding:12px 8px; text-align:center; }
+.dose__term{ font-family:var(--serif); font-weight:600; font-size:14px; color:var(--btn); }
+.dose__ico{ display:flex; justify-content:center; gap:8px; color:var(--btn); margin:6px 0 4px; }
+.dose__ico .ico{ width:30px; height:30px; }
+.dose__main{ font-size:14.5px; line-height:1.6; }
+.dose__main strong{ font-size:19px; color:var(--btn); }
+.text--after{ margin-top:16px; }
+.pic--cream{ max-width:230px; margin:22px auto 0; padding:14px 10px 10px; background:#fff; border:1px solid var(--pink); border-radius:50% 50% 14px 14px / 30% 30% 14px 14px; }
+.pic--cream img{ border-radius:0; width:78%; margin:0 auto; }
+.pic--cream figcaption{ font-size:13.5px; text-align:center; color:var(--btn); font-weight:700; margin-top:6px; }
+.price__pay p{ display:flex; align-items:center; gap:10px; text-align:left; }
+.price__pay .payico{ flex:none; width:34px; height:34px; border-radius:50%; background:#fff; color:var(--btn); display:flex; align-items:center; justify-content:center; }
+.price__pay .payico .ico{ width:20px; height:20px; }
+.steps__free .stepico{ background:#fff; }
+.price__must,.price__sub{ text-wrap:balance; } .price__pay span{ text-wrap:pretty; }
