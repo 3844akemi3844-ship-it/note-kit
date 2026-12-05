@@ -184,3 +184,12 @@ p.edit{ margin-top:14px; }
 .price__pay{ margin-top:14px; padding:12px; background:var(--rose-beige); border-radius:10px; font-size:15px; text-align:left; }
 .price__pay strong{ color:var(--btn); }
 .precheck{ text-align:center; font-size:15px; margin-top:16px; padding:12px; background:#fff; border:1px dashed var(--btn); border-radius:10px; }
+
+/* ファーストビュー：ビフォーアフター */
+.bahero{ max-width:340px; margin:0 auto 22px; }
+.bahero__img{ width:100%; aspect-ratio:778/577; object-fit:cover; border-radius:12px; border:1px solid var(--pink); display:block; }
+.bahero__arrow{ display:flex; justify-content:center; margin:-8px 0; position:relative; z-index:2; }
+.bahero figcaption{ font-size:12.5px; text-align:center; color:#4d5968; margin-top:8px; line-height:1.7; }
+.scene-photo{ max-width:300px; margin:26px auto 0; }
+.scene-photo img{ width:100%; border-radius:12px; }
+.scene-photo figcaption{ font-size:13px; text-align:center; color:#4d5968; margin-top:6px; }
