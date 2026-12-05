@@ -212,3 +212,8 @@ p.edit{ margin-top:14px; }
 .nb{ display:inline-block; }
 .steps p{ font-size:15px; line-height:1.85; }
 .steps h3{ font-size:17px; }
+
+.steps li.steps__label{ padding:0 0 10px; }
+.steps li.steps__label::before,.steps li.steps__label::after{ display:none; }
+.steps__label span{ display:inline-block; padding:2px 16px; background:var(--rose-beige); color:var(--btn); border-radius:999px; font-weight:700; font-size:14px; }
+.steps li:nth-child(2)::before{ top:36px; bottom:-6px; }
