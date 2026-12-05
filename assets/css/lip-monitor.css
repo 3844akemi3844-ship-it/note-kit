@@ -209,3 +209,6 @@ p.edit{ margin-top:14px; }
 
 .steps p{ text-wrap:pretty; line-break:strict; }
 .price__pay p + p{ margin-top:8px; padding-top:8px; border-top:1px solid #fff; }
+.nb{ display:inline-block; }
+.steps p{ font-size:15px; line-height:1.85; }
+.steps h3{ font-size:17px; }
