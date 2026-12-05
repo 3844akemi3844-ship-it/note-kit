@@ -273,3 +273,21 @@ p.edit{ margin-top:14px; }
 .price__pay .payico .ico{ width:20px; height:20px; }
 .steps__free .stepico{ background:#fff; }
 .price__must,.price__sub{ text-wrap:balance; } .price__pay span{ text-wrap:pretty; }
+
+/* 背景を白で統一 */
+.hero{ background:#fff; }
+.sec--rose,.sec--ivory,.lclosing,.closing,.salon{ background:#fff; }
+.steps__free > div{ background:#fff; border:1px solid var(--pink); }
+.steps .free{ background:var(--btn); }
+.price__pay,.optional,.privacy,.fee__pair{ background:#fff; border:1px solid var(--pink); }
+.fee__pair{ border:0; }
+.price__pay .payico{ background:var(--rose-beige); }
+.price__pay p + p{ border-top:1px solid var(--pink); }
+.price__total{ background:#fff; }
+.hero .slot,.photo--hero{ box-shadow:none; }
+/* プチタイトル */
+.puchi{ text-align:center; margin:0 0 22px; }
+.puchi__top{ font-weight:700; color:var(--btn); font-size:clamp(13px,3.8vw,15.5px); letter-spacing:.04em; margin-bottom:10px; }
+.puchi__main{ font-family:var(--serif); font-weight:600; font-size:clamp(20px,6vw,26px); line-height:1.7; color:var(--text); }
+.puchi__main span{ display:inline-block; font-size:1.28em; color:var(--btn); border-bottom:2px solid var(--pink); line-height:1.35; padding:0 .15em; }
+.staff__photo{ margin-top:0; }
