@@ -197,3 +197,9 @@ p.edit{ margin-top:14px; }
 .photo--hero img{ object-position:50% 85%; }
 .case__src{ font-size:13px; text-align:center; color:#4d5968; margin-top:8px; line-height:1.7; }
 .case__note{ text-align:center; font-size:14px; color:#4d5968; margin-top:10px; }
+
+.case__note{ line-height:1.8; }
+.why{ margin-top:22px; padding:16px; background:#fff; border:1px solid var(--pink); border-radius:12px; }
+.why__title{ font-family:var(--serif); font-weight:600; font-size:17px; color:var(--btn); text-align:center; margin-bottom:8px; }
+.why li{ position:relative; padding-left:1.1em; font-size:15.5px; margin-top:4px; }
+.why li::before{ content:"・"; position:absolute; left:-.1em; color:var(--btn); }
