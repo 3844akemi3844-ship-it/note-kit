@@ -306,3 +306,8 @@ p.edit{ margin-top:14px; }
 .case__note p + p{ margin-top:6px; }
 .case__note{ text-align:center; line-height:1.8; }
 .case__note .nb{ display:inline-block; }
+
+.lip .h2,.h2{ font-size:clamp(19px,5.8vw,26px); }
+.dose__main{ white-space:nowrap; }
+.dose__main strong{ white-space:nowrap; }
+@media (max-width:350px){ .dose__main{ font-size:13.5px; } .dose__main strong{ font-size:17px; } .why li{ font-size:14.5px; } }
