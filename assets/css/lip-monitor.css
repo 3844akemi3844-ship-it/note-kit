@@ -311,3 +311,11 @@ p.edit{ margin-top:14px; }
 .dose__main{ white-space:nowrap; }
 .dose__main strong{ white-space:nowrap; }
 @media (max-width:350px){ .dose__main{ font-size:13.5px; } .dose__main strong{ font-size:17px; } .why li{ font-size:14.5px; } }
+
+.vlist{ margin-top:8px; }
+.vlist li{ position:relative; padding-left:1.05em; font-size:15px; line-height:1.8; margin-top:6px; }
+.vlist li::before{ content:""; position:absolute; left:0; top:.78em; width:6px; height:6px; border-radius:50%; background:var(--btn); }
+.steps .vlist li{ display:block; position:relative; padding:0 0 0 1.05em; margin-top:6px; }
+.steps .vlist li::after{ display:none; }
+.steps .vlist li::before{ content:""; position:absolute; left:0; top:.8em; bottom:auto; width:6px; height:6px; border-radius:50%; background:var(--btn); }
+.steps .vlist li:last-child::before{ display:block; }
