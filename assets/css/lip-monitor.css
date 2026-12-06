@@ -301,3 +301,5 @@ p.edit{ margin-top:14px; }
 .puchi__main{ font-size:clamp(21px,6.4vw,28px); }
 .puchi__main span{ font-size:1.4em; color:var(--btn); border-bottom:0; padding:0 .2em; line-height:1.4; background:linear-gradient(transparent 52%, var(--pink) 52%, var(--pink) 92%, transparent 92%); }
 .steps .free{ font-size:clamp(12px,3.5vw,14.5px); padding:1px 12px; }
+.steps__note{ margin-top:6px; font-size:14px !important; color:var(--text); }
+.steps__note strong{ color:var(--btn); font-weight:700; }
