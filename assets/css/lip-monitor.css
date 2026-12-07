@@ -340,3 +340,4 @@ p.edit{ margin-top:14px; }
 @media (max-width:350px){ .kodawari h3{ font-size:15px; } .kodawari p{ font-size:13.5px; } .kodawari p br{ display:none; } }
 .kodawari h3{ text-wrap:balance; }
 .promo__note .nb{ display:inline-block; }
+.hero__future{ color:#b8485d; }
