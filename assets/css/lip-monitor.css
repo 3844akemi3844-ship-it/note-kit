@@ -341,3 +341,8 @@ p.edit{ margin-top:14px; }
 .kodawari h3{ text-wrap:balance; }
 .promo__note .nb{ display:inline-block; }
 .hero__future{ color:#b8485d; }
+
+.wish{ margin-top:22px; padding:16px 14px; border:1px solid var(--pink); border-radius:14px; background:#fff; }
+.wish__title{ font-family:var(--serif); font-weight:600; color:var(--btn); text-align:center; font-size:17px; margin-bottom:8px; }
+.wish li{ position:relative; padding-left:1.7em; font-size:15.5px; line-height:1.8; margin-top:6px; }
+.wish li::before{ content:""; position:absolute; left:.1em; top:.55em; width:.5em; height:.9em; border:solid var(--btn); border-width:0 2px 2px 0; transform:rotate(45deg) scale(.8); }
