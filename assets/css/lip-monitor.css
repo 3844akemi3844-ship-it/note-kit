@@ -319,3 +319,24 @@ p.edit{ margin-top:14px; }
 .steps .vlist li::after{ display:none; }
 .steps .vlist li::before{ content:""; position:absolute; left:0; top:.8em; bottom:auto; width:6px; height:6px; border-radius:50%; background:var(--btn); }
 .steps .vlist li:last-child::before{ display:block; }
+
+/* ヒーロータイトル（悩み×未来×最短） */
+.hero__title{ font-size:clamp(20px,6.4vw,32px); line-height:1.55; margin-bottom:18px; }
+.hero__worry{ display:inline-block; font-size:.92em; color:var(--btn); }
+.hero__title em{ font-style:normal; display:inline-block; font-size:1.35em; font-weight:700; color:var(--btn); background:linear-gradient(transparent 55%, var(--pink) 55%, var(--pink) 92%, transparent 92%); padding:0 .2em; line-height:1.4; margin-top:2px; }
+.hero__prod{ display:block; font-size:.62em; letter-spacing:.2em; color:var(--text); margin-top:6px; font-weight:600; }
+.hero__sub strong{ font-size:clamp(17px,5vw,20px); line-height:1.6; margin-top:0; }
+.hero__sub small{ display:block; font-size:12px; color:#4d5968; margin-top:6px; font-weight:400; }
+/* 50%OFF を赤で */
+:root{ --red:#d6303a; }
+.promo__off strong{ color:var(--red); }
+.promo__off span{ background:var(--red); color:#fff; }
+.price__off{ background:var(--red); color:#fff; font-weight:700; }
+/* こだわり */
+.kodawari li{ display:flex; gap:12px; align-items:flex-start; border:1px solid var(--pink); border-radius:14px; padding:14px 14px; margin-bottom:10px; background:#fff; }
+.kodawari__no{ flex:none; width:28px; height:28px; border-radius:50%; background:var(--btn); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; font-size:14px; margin-top:2px; }
+.kodawari h3{ font-family:var(--serif); font-size:16.5px; font-weight:600; color:var(--btn); line-height:1.5; }
+.kodawari p{ font-size:14.5px; line-height:1.8; margin-top:3px; }
+@media (max-width:350px){ .kodawari h3{ font-size:15px; } .kodawari p{ font-size:13.5px; } .kodawari p br{ display:none; } }
+.kodawari h3{ text-wrap:balance; }
+.promo__note .nb{ display:inline-block; }
