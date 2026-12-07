@@ -340,17 +340,3 @@ p.edit{ margin-top:14px; }
 @media (max-width:350px){ .kodawari h3{ font-size:15px; } .kodawari p{ font-size:13.5px; } .kodawari p br{ display:none; } }
 .kodawari h3{ text-wrap:balance; }
 .promo__note .nb{ display:inline-block; }
-
-/* ヒーロータイトル：目を引くデザイン */
-.hero__title{ display:flex; flex-direction:column; align-items:center; gap:0; margin-bottom:20px; line-height:1.3; }
-.hero__worry{ position:relative; display:inline-block; background:var(--btn); color:#fff; font-weight:600; font-size:clamp(17px,5.4vw,24px); letter-spacing:.14em; padding:7px 22px 7px 26px; border-radius:6px; box-shadow:0 6px 14px rgba(52,80,110,.22); }
-.hero__worry::after{ content:""; position:absolute; left:50%; bottom:-9px; transform:translateX(-50%); border:9px solid transparent; border-top-color:var(--btn); border-bottom:0; }
-.hero__future{ margin-top:18px; font-size:clamp(20px,6.5vw,31px); font-weight:700; color:var(--text); letter-spacing:.04em; }
-.hero__future b{ font-weight:700; color:var(--btn); font-size:1.12em; text-emphasis:filled circle; text-emphasis-color:var(--pink); -webkit-text-emphasis:filled circle; -webkit-text-emphasis-color:var(--pink); padding:0 .1em; }
-.hero__fast{ font-style:normal; display:flex; align-items:baseline; justify-content:center; gap:2px; margin-top:8px; color:var(--btn); font-weight:700; padding:0 .3em .06em; background:linear-gradient(transparent 62%, var(--pink) 62%, var(--pink) 94%, transparent 94%); }
-.hero__fast small{ font-size:clamp(20px,6.4vw,30px); font-weight:700; }
-.hero__fast i{ font-style:normal; font-family:var(--serif); font-weight:700; font-size:clamp(66px,21vw,100px); line-height:.95; margin:0 .04em; }
-.hero__prod{ display:flex; align-items:center; justify-content:center; gap:10px; width:100%; margin-top:14px; font-size:clamp(13px,3.9vw,16px); letter-spacing:.22em; color:var(--text); font-weight:600; }
-.hero__prod::before,.hero__prod::after{ content:""; height:1px; width:clamp(24px,10vw,44px); background:var(--gold); }
-.hero__fast{ margin-top:0; }
-.hero__future{ margin-top:16px; }
