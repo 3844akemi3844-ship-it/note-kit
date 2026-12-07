@@ -346,3 +346,6 @@ p.edit{ margin-top:14px; }
 .wish__title{ font-family:var(--serif); font-weight:600; color:var(--btn); text-align:center; font-size:17px; margin-bottom:8px; }
 .wish li{ position:relative; padding-left:1.7em; font-size:15.5px; line-height:1.8; margin-top:6px; }
 .wish li::before{ content:""; position:absolute; left:.1em; top:.55em; width:.5em; height:.9em; border:solid var(--btn); border-width:0 2px 2px 0; transform:rotate(45deg) scale(.8); }
+.hero__worryline{ font-size:clamp(13px,3.9vw,15.5px); font-weight:500; color:var(--text); margin:2px 0 10px; letter-spacing:.02em; }
+.hero__worryline{ text-wrap:balance; }
+.hero__worryline .nb{ display:inline-block; }
