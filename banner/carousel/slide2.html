@@ -34,46 +34,46 @@ body{background:#fff}
     <!-- figure: fig coords 0..400 x 0..720, scale .86 -->
     <g transform="translate(368,10) scale(.86)">
       <!-- head / hair -->
-      <ellipse class="ln" cx="200" cy="64" rx="29" ry="35"/>
-      <path class="ln" d="M172 58C174 30 192 22 200 22C214 22 228 32 228 58"/>
-      <circle class="ln" cx="200" cy="16" r="11"/>
-      <path class="ln" d="M186 66q5 4 10 0M204 66q5 4 10 0"/>
-      <path class="ln" d="M192 88q8 5 16 0"/>
+      <ellipse class="ln" cx="200" cy="54" rx="25" ry="31"/>
+      <path class="ln" d="M175 50C177 26 190 18 200 18C212 18 224 28 225 50"/>
+      <circle class="ln" cx="200" cy="11" r="9"/>
+      <path class="ln" d="M188 58q4 3 8 0M204 58q4 3 8 0"/>
+      <path class="ln" d="M194 78q6 4 12 0"/>
       <!-- neck -->
-      <path class="ln" d="M188 98L186 120M212 98L214 120"/>
-      <!-- left half, mirrored for right -->
+      <path class="ln" d="M190 84L188 112M210 84L212 112"/>
       <g id="half">
-        <path class="ln" d="M186 120C160 124 134 128 120 138"/>
+        <!-- shoulder -->
+        <path class="ln" d="M188 112C168 116 146 120 132 128"/>
         <!-- arm outer / inner -->
-        <path class="ln" d="M120 138C102 156 96 206 94 262C92 312 80 352 70 384"/>
-        <path class="ln" d="M142 154C138 204 132 250 126 292C120 330 110 362 98 390"/>
-        <path class="ln" d="M70 384C64 398 72 412 86 406C96 402 100 396 98 390"/>
+        <path class="ln" d="M132 128C118 142 114 196 112 250C110 296 100 332 92 368"/>
+        <path class="ln" d="M148 166C144 206 138 244 134 280C130 316 122 346 112 374"/>
+        <path class="ln" d="M92 368C88 384 90 398 98 400C104 398 110 388 112 374"/>
         <!-- torso -->
-        <path class="ln" d="M142 154C140 204 156 252 154 298C152 344 126 372 122 412"/>
+        <path class="ln" d="M148 166C148 204 166 232 164 258C162 296 126 316 126 350"/>
         <!-- bust under-curve -->
-        <path class="ln" d="M164 196C170 222 196 222 199 196"/>
+        <path class="ln" d="M164 196C170 220 193 220 198 197"/>
         <!-- collarbone -->
-        <path class="ln" d="M190 126C176 130 166 132 156 134"/>
+        <path class="ln" d="M190 122C178 126 168 127 158 129"/>
         <!-- leg -->
-        <path class="ln" d="M122 412C116 490 128 556 138 610C142 650 140 686 138 704"/>
-        <path class="ln" d="M199 446C192 500 176 560 170 610C167 650 166 686 168 704"/>
-        <path class="ln" d="M138 704C130 712 126 718 132 722C146 724 162 722 168 716C170 712 168 708 168 704"/>
+        <path class="ln" d="M126 350C126 416 138 480 150 540C156 580 146 630 152 686"/>
+        <path class="ln" d="M199 384C190 450 176 500 168 546C164 590 162 640 166 686"/>
+        <path class="ln" d="M152 686C146 698 144 708 150 712C160 714 170 712 172 706C172 700 168 694 166 686"/>
       </g>
       <g transform="translate(400,0) scale(-1,1)"><use href="#half"/></g>
       <!-- pelvis line -->
-      <path class="ln" d="M122 412C150 436 176 436 199 448C224 436 250 436 278 412"/>
+      <path class="ln" d="M126 350C154 374 180 378 199 386C220 378 244 374 274 350"/>
     </g>
 
     <!-- markers (canvas coords) -->
-    <circle class="mk" cx="540" cy="79" r="13"/>
-    <circle class="mk" cx="491" cy="146" r="14"/>
-    <circle class="mk" cx="449" cy="235" r="14"/>
-    <circle class="mk" cx="567" cy="184" r="14"/>
-    <circle class="mk" cx="545" cy="356" r="14"/>
-    <circle class="mk" cx="498" cy="382" r="14"/>
-    <circle class="mk" cx="497" cy="480" r="15"/>
-    <circle class="mk" cx="499" cy="604" r="13"/>
-
+<circle class="mk" cx="540" cy="75" r="13"/>
+    <circle class="mk" cx="494" cy="158" r="14"/>
+    <circle class="mk" cx="466" cy="227" r="14"/>
+    <circle class="mk" cx="568" cy="187" r="14"/>
+    <circle class="mk" cx="545" cy="313" r="14"/>
+    <circle class="mk" cx="499" cy="332" r="14"/>
+    <circle class="mk" cx="504" cy="474" r="14"/>
+    <circle class="mk" cx="504" cy="598" r="13"/>
+    
     <!-- お尻 inset (back view, simple) -->
     <circle cx="692" cy="518" r="70" fill="#fff" stroke="#e8d3cf" stroke-width="2"/>
     <circle cx="692" cy="518" r="70" fill="#fbf4f2"/>
@@ -82,7 +82,7 @@ body{background:#fff}
     <circle class="mk" cx="716" cy="526" r="15"/>
 
     <!-- leader lines -->
-    <path class="ld" d="M330 146H473"/><rect class="pill" x="244" y="117" width="86" height="58" rx="29"/><text class="lb" x="287.0" y="146" text-anchor="middle">脇</text><path class="ld" d="M330 235H431"/><rect class="pill" x="211" y="206" width="119" height="58" rx="29"/><text class="lb" x="270.5" y="235" text-anchor="middle">ひじ</text><path class="ld" d="M330 382H480"/><rect class="pill" x="178" y="353" width="152" height="58" rx="29"/><text class="lb" x="254.0" y="382" text-anchor="middle">鼠径部</text><path class="ld" d="M330 480H479"/><rect class="pill" x="211" y="451" width="119" height="58" rx="29"/><text class="lb" x="270.5" y="480" text-anchor="middle">ひざ</text><path class="ld" d="M330 604H481"/><rect class="pill" x="145" y="575" width="185" height="58" rx="29"/><text class="lb" x="237.5" y="604" text-anchor="middle">くるぶし</text><path class="ld" d="M558 79H770"/><rect class="pill" x="770" y="50" width="152" height="58" rx="29"/><text class="lb" x="846.0" y="79" text-anchor="middle">リップ</text><path class="ld" d="M585 184H770"/><rect class="pill" x="770" y="155" width="152" height="58" rx="29"/><text class="lb" x="846.0" y="184" text-anchor="middle">バスト</text><path class="ld" d="M563 356H770"/><rect class="pill" x="770" y="327" width="185" height="58" rx="29"/><text class="lb" x="862.5" y="356" text-anchor="middle">Vライン</text><rect class="pill" x="782" y="489" width="119" height="58" rx="29"/><text class="lb" x="841.5" y="518" text-anchor="middle">お尻</text>
+    <path class="ld" d="M330 158H476"/><rect class="pill" x="244" y="129" width="86" height="58" rx="29"/><text class="lb" x="287.0" y="158" text-anchor="middle">脇</text><path class="ld" d="M330 227H448"/><rect class="pill" x="211" y="198" width="119" height="58" rx="29"/><text class="lb" x="270.5" y="227" text-anchor="middle">ひじ</text><path class="ld" d="M330 332H481"/><rect class="pill" x="178" y="303" width="152" height="58" rx="29"/><text class="lb" x="254.0" y="332" text-anchor="middle">鼠径部</text><path class="ld" d="M330 474H486"/><rect class="pill" x="211" y="445" width="119" height="58" rx="29"/><text class="lb" x="270.5" y="474" text-anchor="middle">ひざ</text><path class="ld" d="M330 598H486"/><rect class="pill" x="145" y="569" width="185" height="58" rx="29"/><text class="lb" x="237.5" y="598" text-anchor="middle">くるぶし</text><path class="ld" d="M558 75H770"/><rect class="pill" x="770" y="46" width="152" height="58" rx="29"/><text class="lb" x="846.0" y="75" text-anchor="middle">リップ</text><path class="ld" d="M586 187H770"/><rect class="pill" x="770" y="158" width="152" height="58" rx="29"/><text class="lb" x="846.0" y="187" text-anchor="middle">バスト</text><path class="ld" d="M563 313H770"/><rect class="pill" x="770" y="284" width="185" height="58" rx="29"/><text class="lb" x="862.5" y="313" text-anchor="middle">Vライン</text><rect class="pill" x="782" y="489" width="119" height="58" rx="29"/><text class="lb" x="841.5" y="518" text-anchor="middle">お尻</text>
   </svg>
 
   <div class="lead">お肌と同じように<br>身体の気になる部分にも美容ケアを。</div>
