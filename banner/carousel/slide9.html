@@ -6,24 +6,28 @@
 body{background:#fff}
 #s{ position:relative; width:1080px; height:1350px; overflow:hidden; background:#fff; font-family:"Noto Sans JP",sans-serif; color:var(--text); text-align:center; }
 .abs{ position:absolute; left:0; right:0; }
-.title{ top:46px; font-family:"Shippori Mincho",serif; font-weight:800; font-size:72px; letter-spacing:.06em; color:var(--navy); line-height:1.2; }
-.row{ position:absolute; left:70px; right:70px; top:164px; display:flex; align-items:center; gap:44px; text-align:left; }
-.ph{ width:300px; height:330px; flex:none; border-radius:16px; overflow:hidden; box-shadow:14px 14px 0 var(--pale); }
+.title{ top:40px; font-family:"Shippori Mincho",serif; font-weight:800; font-size:72px; letter-spacing:.06em; color:var(--navy); line-height:1.2; }
+.row{ position:absolute; left:70px; right:70px; top:146px; display:flex; align-items:center; gap:44px; text-align:left; }
+.ph{ width:262px; height:292px; flex:none; border-radius:16px; overflow:hidden; box-shadow:14px 14px 0 var(--pale); }
 .ph img{ width:100%; height:100%; object-fit:cover; object-position:50% 20%; display:block; }
 .catch{ font-family:"Shippori Mincho",serif; font-weight:800; font-size:40px; line-height:1.65; letter-spacing:.04em; color:var(--navy); white-space:nowrap; }
 .catch em{ font-style:normal; color:var(--rose); }
-.offer{ top:524px; font-family:"Shippori Mincho",serif; font-weight:800; font-size:44px; line-height:1.4; letter-spacing:.06em; color:var(--navy); }
+.offer{ top:462px; font-family:"Shippori Mincho",serif; font-weight:800; font-size:41px; line-height:1.4; letter-spacing:.06em; color:var(--navy); }
 .offer .em{ color:var(--dp); font-size:1.26em; letter-spacing:.08em; }
-.btn{ position:absolute; left:110px; right:110px; top:772px; background:var(--navy); color:#fff; border-radius:999px; padding:22px 0 26px; font-weight:900; font-size:42px; line-height:1.4; letter-spacing:.06em; box-shadow:0 10px 22px rgba(52,80,110,.28); }
-.btn small{ display:block; font-size:28px; font-weight:500; letter-spacing:.1em; opacity:.95; }
+.btn{ position:absolute; left:110px; right:110px; top:680px; background:var(--navy); color:#fff; border-radius:999px; padding:18px 0 22px; font-weight:900; font-size:40px; line-height:1.4; letter-spacing:.06em; box-shadow:0 10px 22px rgba(52,80,110,.28); }
+.btn small{ display:block; font-size:26px; font-weight:500; letter-spacing:.1em; opacity:.95; }
 .line{ top:960px; font-size:32px; font-weight:500; line-height:1.65; letter-spacing:.03em; color:var(--text); }
 .line b{ font-weight:900; color:var(--navy); }
-.note{ top:1076px; font-size:25px; color:#5b6674; letter-spacing:.02em; }
-.gl{ position:absolute; left:50%; transform:translateX(-50%); width:120px; height:2px; background:var(--gold); top:1150px; }
-.loc{ top:1168px; font-size:28px; font-weight:500; color:var(--text); letter-spacing:.08em; display:flex; justify-content:center; align-items:center; gap:8px; }
+.lineblk{ position:absolute; left:110px; right:110px; top:858px; display:flex; align-items:center; justify-content:space-between; text-align:left; }
+.lt{ font-size:34px; font-weight:500; line-height:1.6; letter-spacing:.03em; color:var(--text); }
+.lt b{ font-weight:900; color:var(--navy); }
+.qr{ width:176px; height:176px; display:block; }
+.note{ top:1050px; font-size:25px; color:#5b6674; letter-spacing:.02em; }
+.gl{ position:absolute; left:50%; transform:translateX(-50%); width:120px; height:2px; background:var(--gold); top:1112px; }
+.loc{ top:1130px; font-size:28px; font-weight:500; color:var(--text); letter-spacing:.08em; display:flex; justify-content:center; align-items:center; gap:8px; }
 .loc svg{ width:26px; height:26px; }
-.brand{ top:1204px; font-family:"Shippori Mincho",serif; font-weight:700; font-size:56px; letter-spacing:.1em; color:var(--navy); line-height:1.2; }
-.concept{ top:1278px; font-size:26px; color:#4d5968; letter-spacing:.08em; line-height:1.5; }
+.brand{ top:1168px; font-family:"Shippori Mincho",serif; font-weight:700; font-size:56px; letter-spacing:.1em; color:var(--navy); line-height:1.2; }
+.concept{ top:1244px; font-size:26px; color:#4d5968; letter-spacing:.08em; line-height:1.5; }
 </style></head><body>
 <div id="s">
   <div class="abs title">ご予約・お問い合わせ</div>
@@ -33,7 +37,7 @@ body{background:#fff}
   </div>
   <div class="abs offer"><span class="em">12月限定</span><br>リップメラニンケア<br>モニター<span class="em">5名様</span>募集</div>
   <div class="btn">ご予約・詳細は<br>プロフィールのリンクから</div>
-  <div class="abs line">ご不明な点やご相談は<br><b>公式LINE</b>からお気軽にお問い合わせください。</div>
+  <div class="lineblk"><div class="lt">ご不明な点やご相談は<br><b>公式LINE</b>からお気軽に<br>お問い合わせください。</div><img class="qr" src="line-qr.png" alt="公式LINEのQRコード"></div>
   <div class="abs note">※モニター条件・詳細はキャプションをご確認ください。</div>
   <div class="gl"></div>
   <div class="abs loc"><svg viewBox="0 0 24 24" fill="#c27a82"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>福岡県宗像市</div>
