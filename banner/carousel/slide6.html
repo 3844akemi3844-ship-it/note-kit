@@ -1,0 +1,44 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{ --navy:#34506e; --pale:#f3e6e3; --pink:#ebc7c1; --dusty:#d49a98; --gold:#e6c86e; --text:#2f3a48; }
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff}
+#s{ position:relative; width:1080px; height:1350px; overflow:hidden; background:#fff; font-family:"Noto Sans JP",sans-serif; color:var(--text); text-align:center; }
+.abs{ position:absolute; left:0; right:0; }
+.title{ top:50px; font-family:"Shippori Mincho",serif; font-weight:800; font-size:60px; letter-spacing:.05em; color:var(--navy); line-height:1.3; }
+.title span{ color:#b8485d; }
+.sub{ top:146px; font-family:"Shippori Mincho",serif; font-weight:600; font-size:32px; line-height:1.55; letter-spacing:.06em; color:var(--text); }
+.vline{ position:absolute; left:99px; width:2px; background:var(--gold); }
+.row{ position:absolute; left:70px; right:60px; height:148px; display:flex; align-items:center; text-align:left; }
+.dot{ position:relative; z-index:2; width:60px; height:60px; border-radius:50%; background:var(--navy); color:#fff; font-family:"Cormorant Garamond",serif; font-weight:700; font-size:30px; display:flex; align-items:center; justify-content:center; flex:none; margin-right:34px; box-shadow:0 0 0 8px #fff; font-feature-settings:"lnum" 1; }
+.tx{ flex:1; }
+.st{ font-family:"Cormorant Garamond",serif; font-weight:700; font-size:26px; letter-spacing:.2em; color:var(--dusty); line-height:1.1; font-feature-settings:"lnum" 1; font-variant-numeric:lining-nums; }
+.h{ font-size:40px; font-weight:900; color:var(--navy); line-height:1.3; margin-top:2px; letter-spacing:.02em; }
+.d{ font-size:27px; color:#4d5968; line-height:1.5; margin-top:4px; }
+.th{ width:210px; height:132px; border-radius:14px; overflow:hidden; flex:none; margin-left:16px; background:var(--pale); display:flex; align-items:center; justify-content:center; }
+.th img{ width:100%; height:100%; object-fit:cover; display:block; }
+.th.lip img{ transform:scale(2.0); transform-origin:60% 76%; }
+.th.face img{ transform:scale(1.5); transform-origin:72% 28%; }
+.th.cream img{ width:auto; height:116px; object-fit:contain; }
+.close{ top:1074px; font-family:"Shippori Mincho",serif; font-weight:800; font-size:48px; line-height:1.55; letter-spacing:.06em; color:var(--navy); }
+.close em{ font-style:normal; color:#b8485d; }
+.gold{ position:absolute; left:50%; transform:translateX(-50%); width:110px; height:2px; background:var(--gold); top:1050px; }
+.brand{ position:absolute; left:70px; bottom:36px; font-family:"Shippori Mincho",serif; font-weight:600; font-size:34px; letter-spacing:.1em; color:var(--navy); }
+.swipe{ position:absolute; right:60px; bottom:40px; font-size:26px; letter-spacing:.22em; color:var(--navy); font-weight:500; }
+</style></head><body>
+<div id="s">
+  <div class="abs title">リップメラニンケア <span>施術の流れ</span></div>
+  <div class="abs sub">初めての方にも安心して<br>お受けいただけるように。</div>
+  <div class="vline" style="top:366px;height:592px"></div>
+<div class="row" style="top:292px"><div class="dot">01</div><div class="tx"><div class="st">STEP 01</div><div class="h">カウンセリング</div><div class="d">お悩みや唇の状態を確認</div></div><div class="th img"><img src="counsel-2.jpg" alt=""></div></div>
+<div class="row" style="top:440px"><div class="dot">02</div><div class="tx"><div class="st">STEP 02</div><div class="h">施術前の写真撮影</div><div class="d">現在の唇の状態を記録</div></div></div>
+<div class="row" style="top:588px"><div class="dot">03</div><div class="tx"><div class="st">STEP 03</div><div class="h">メラニンケア施術</div><div class="d">唇のくすみや色むらにアプローチ</div></div><div class="th lip"><img src="salon-scene.jpg" alt=""></div></div>
+<div class="row" style="top:736px"><div class="dot">04</div><div class="tx"><div class="st">STEP 04</div><div class="h">アフターケアのご説明</div><div class="d">専用の維持クリームでご自宅でもケア</div></div><div class="th cream"><img src="product-cream.png" alt=""></div></div>
+<div class="row" style="top:884px"><div class="dot">05</div><div class="tx"><div class="st">STEP 05</div><div class="h">約3週間後の経過チェック</div><div class="d">唇の状態を確認し、今後のケアをご提案</div></div><div class="th face"><img src="counsel-1.jpg" alt=""></div></div>
+  <div class="gold"></div>
+  <div class="abs close">施術して終わりではなく<br><em>その後の美しさもサポートします。</em></div>
+  <div class="brand">A＋salon</div>
+  <div class="swipe">SWIPE →</div>
+</div>
+</body></html>
