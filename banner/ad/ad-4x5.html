@@ -5,16 +5,16 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#fff}
 #ad{ position:relative; width:1080px; height:1350px; overflow:hidden; background:#fff; font-family:"Noto Sans JP",sans-serif; color:var(--text); }
-.back{ position:absolute; left:398px; top:168px; width:640px; height:800px; background:var(--pale); }
-.photo{ position:absolute; left:380px; top:150px; width:640px; height:800px; }
+.back{ position:absolute; left:398px; top:196px; width:640px; height:774px; background:var(--pale); }
+.photo{ position:absolute; left:380px; top:178px; width:640px; height:772px; }
 .photo img{ width:100%; height:100%; display:block; object-fit:cover; }
 /* 縦書き */
-.tate{ position:absolute; left:70px; top:140px; height:800px; width:250px; display:flex; flex-direction:row-reverse; justify-content:center; }
+.tate{ position:absolute; left:70px; top:168px; height:772px; width:250px; display:flex; flex-direction:row-reverse; justify-content:center; }
 .tate p{ writing-mode:vertical-rl; font-family:"Shippori Mincho",serif; font-weight:700; color:var(--navy); letter-spacing:.14em; line-height:1; }
 .tate .l1{ font-size:62px; margin-left:38px; }
 .tate .l2{ font-size:62px; margin-top:96px; }
 .tate .l2 b{ font-size:86px; color:var(--navy); font-weight:800; }
-.tate::before{ content:""; position:absolute; left:30px; top:0; width:2px; height:800px; background:var(--gold); }
+.tate::before{ content:""; position:absolute; left:30px; top:0; width:2px; height:772px; background:var(--gold); }
 /* メラニンケア */
 .title{ position:absolute; left:64px; top:972px; font-family:"Shippori Mincho",serif; font-weight:800; font-size:124px; line-height:1; letter-spacing:.03em; color:var(--navy); white-space:nowrap; }
 .row{ position:absolute; left:64px; top:1106px; display:flex; align-items:center; gap:26px; }
@@ -22,13 +22,13 @@ body{background:#fff}
 .off small{ font-size:.5em; font-weight:900; }
 .limit{ background:var(--navy); color:#fff; font-weight:700; font-size:40px; letter-spacing:.08em; padding:14px 28px; border-radius:6px; white-space:nowrap; line-height:1.3; }
 /* リボン */
-.ribbon{ position:absolute; left:50%; top:22px; width:640px; height:98px; transform:translateX(-50%);
+.ribbon{ position:absolute; left:50%; top:92px; width:600px; height:78px; transform:translateX(-50%);
   background:linear-gradient(180deg,#f6ebe8 0%,#ecd2cc 100%);
   clip-path:polygon(0 0,100% 0,calc(100% - 34px) 50%,100% 100%,0 100%,34px 50%);
   display:flex; align-items:center; justify-content:center; filter:drop-shadow(0 6px 10px rgba(52,80,110,.22)); }
 .ribbon::before,.ribbon::after{ content:""; position:absolute; left:58px; right:58px; height:2px; background:var(--gold); }
 .ribbon::before{ top:9px } .ribbon::after{ bottom:9px }
-.ribbon span{ font-family:"Cormorant Garamond",serif; font-weight:700; font-size:68px; letter-spacing:.2em; color:var(--navy); padding-left:.2em; line-height:1; }
+.ribbon span{ font-family:"Cormorant Garamond",serif; font-weight:700; font-size:54px; letter-spacing:.2em; color:var(--navy); padding-left:.2em; line-height:1; }
 .price{ position:absolute; left:114px; top:612px; width:230px; text-align:left; }
 .price .lb{ font-size:26px; font-weight:500; color:#4d5968; letter-spacing:.04em; }
 .price .old{ font-size:40px; font-weight:500; color:#4d5968; text-decoration:line-through; text-decoration-thickness:2px; margin-bottom:18px; white-space:nowrap; }
@@ -36,8 +36,10 @@ body{background:#fff}
 .price .new{ font-size:49px; font-weight:900; color:var(--navy); line-height:1.15; white-space:nowrap; }
 .price .tax{ font-size:26px; font-weight:500; color:var(--navy); }
 .note{ position:absolute; left:64px; top:1254px; font-size:29px; font-weight:500; color:var(--text); letter-spacing:.02em; white-space:nowrap; }
-.salon{ position:absolute; left:114px; top:884px; font-family:"Shippori Mincho",serif; font-weight:700; font-size:42px; letter-spacing:.08em; color:var(--navy); white-space:nowrap; line-height:1; }
+.salon{ position:absolute; left:114px; top:894px; font-family:"Shippori Mincho",serif; font-weight:700; font-size:42px; letter-spacing:.08em; color:var(--navy); white-space:nowrap; line-height:1; }
 .area{ position:absolute; left:116px; top:938px; font-size:25px; font-weight:500; letter-spacing:.1em; color:var(--text); white-space:nowrap; line-height:1; }
+.loc{ position:absolute; left:50%; top:14px; transform:translateX(-50%); display:flex; align-items:center; gap:12px; background:var(--navy); color:#fff; font-weight:900; font-size:34px; letter-spacing:.12em; padding:6px 38px 8px 28px; border-radius:999px; white-space:nowrap; box-shadow:0 6px 12px rgba(52,80,110,.22); }
+.loc svg{ width:30px; height:30px; flex:none; }
 </style></head><body>
 <div id="ad">
   <div class="back"></div>
@@ -47,8 +49,8 @@ body{background:#fff}
   <div class="row"><div class="off">50<small>％</small>OFF</div><div class="limit">先着5名様限定</div></div>
   <div class="price"><div class="lb">通常価格</div><div class="old">77,000円</div><div class="lb2">モニター価格</div><div class="new">38,500円</div><div class="tax">（税込）</div></div>
   <div class="note">※別途、専用クリーム12,100円（税込）の購入が必須です</div>
+  <div class="loc"><svg viewBox="0 0 24 24" fill="#ebc7c1"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>福岡県宗像市</div>
   <div class="salon">A＋salon</div>
-  <div class="area">福岡県宗像市</div>
   <div class="ribbon"><span>NEW MENU</span></div>
 </div>
 </body></html>
