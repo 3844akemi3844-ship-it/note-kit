@@ -427,25 +427,24 @@ p.edit{ margin-top:14px; }
 
 /* ===== お悩みの場面：モノトーンで、悩みを深く ===== */
 .scenes{ display:block; }
-.shot{ position:relative; container-type:inline-size; aspect-ratio:3/4; border-radius:14px; overflow:hidden; margin-bottom:16px; background:#e8e8e8; box-shadow:0 8px 22px rgba(47,58,72,.14); }
-.shot img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:grayscale(1) contrast(1.04); }
-.shot__label{ position:absolute; background:#4a4a4a; color:#fff; font-family:var(--serif); font-weight:500; font-size:3.9cqw; letter-spacing:.06em; padding:1.3cqw 2.6cqw; line-height:1.4; white-space:nowrap; }
-.shot__text{ position:absolute; font-family:var(--serif); font-weight:500; color:#3a3a3a; line-height:1.38; letter-spacing:.02em; text-shadow:0 0 12px rgba(255,255,255,.55); }
+.shot{ position:relative; container-type:inline-size; border-radius:14px; overflow:hidden; margin-bottom:16px; background:#e8e8e8; box-shadow:0 8px 22px rgba(47,58,72,.14); }
+.shot img{ display:block; width:100%; height:auto; filter:grayscale(1) contrast(1.04); }
+.shot__label{ position:absolute; background:#4a4a4a; color:#fff; font-family:var(--serif); font-weight:500; letter-spacing:.06em; padding:1.3cqw 2.6cqw; line-height:1.4; white-space:nowrap; }
+.shot__text{ position:absolute; font-family:var(--serif); font-weight:500; color:#3a3a3a; letter-spacing:.02em; text-shadow:0 0 12px rgba(255,255,255,.55); }
 .shot__text span{ display:block; white-space:nowrap; }
-.shot__line{ position:absolute; width:38cqw; height:auto; }
-.shot--remove .shot__label{ left:60%; top:9.6%; font-size:3.6cqw; }
-.shot--remove .shot__text{ left:62%; top:16.5%; font-size:4.85cqw; }
-.shot--remove .shot__line{ left:55%; top:42%; }
-.shot--apply .shot__label{ left:47%; top:21.5%; }
-.shot--apply .shot__text{ left:47.5%; top:31.5%; font-size:6.3cqw; }
-.shot--apply .shot__line{ left:50%; top:60%; width:44cqw; }
-.photo--mono img{ filter:grayscale(1) contrast(1.05); }
-
-.shot--mirror{ background:linear-gradient(180deg,#e7e7e7 0,#eeeeee 100%); }
-.shot--mirror img{ inset:auto 0 0 0; width:100%; height:auto; aspect-ratio:1/1; -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 24%); mask-image:linear-gradient(to bottom,transparent 0,#000 24%); }
-.shot--mirror .shot__label{ left:8%; top:8%; }
-.shot--mirror .shot__text{ left:8.5%; top:15.5%; font-size:5.9cqw; }
-.shot--mirror .shot__line{ left:8%; top:29.5%; width:44cqw; }
+.shot__line{ position:absolute; height:auto; }
+/* 口紅を落としたとき（1188×1324） */
+.shot--remove .shot__label{ left:57%; top:10.8%; font-size:3.4cqw; }
+.shot--remove .shot__text{ left:60.5%; top:20%; font-size:5.2cqw; line-height:1.55; }
+.shot--remove .shot__line{ left:69%; top:48.6%; width:27cqw; }
+/* 鏡で唇を見たとき（1086×1448） */
+.shot--mirror .shot__label{ left:57%; top:12%; font-size:3.6cqw; }
+.shot--mirror .shot__text{ left:61.5%; top:19.4%; font-size:5cqw; line-height:1.7; }
+.shot--mirror .shot__line{ left:68%; top:46%; width:26cqw; }
+/* 新しい口紅を塗ったとき（1080×1348） */
+.shot--apply .shot__label{ left:47%; top:21.5%; font-size:3.9cqw; }
+.shot--apply .shot__text{ left:47.4%; top:32.4%; font-size:6.2cqw; line-height:1.8; }
+.shot--apply .shot__line{ left:49.5%; top:58.7%; width:42cqw; }
 </style>
 </head>
 <body>
@@ -470,7 +469,7 @@ p.edit{ margin-top:14px; }
     </div>
     <p class="promo__note"><span class="nb">※別途、</span><span class="nb">専用クリーム12,100円（税込）の</span><span class="nb">購入が必須です</span></p>
   </div>
-  <figure class="photo photo--hero"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/salon-scene.jpg" alt="A＋salonでの施術の様子"></figure>
+  <figure class="photo photo--hero"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@b1aca14b7b85e09c227bf22f05cca3494aef7b89/assets/images/salon-scene.jpg" alt="A＋salonでの施術の様子"></figure>
   <p class="hero__worryline"><span class="nb">唇のくすみ・黒ずみ・</span><span class="nb">血色の悪さが</span><span class="nb">気になる方へ</span></p>
   <p class="hero__sub"><strong>成分にこだわった、リップケア</strong><small>※仕上がり・回数には個人差があります</small></p>
   <a class="btn" href="#price">モニター料金・条件を見る</a>
@@ -482,21 +481,21 @@ p.edit{ margin-top:14px; }
   <h2 class="h2">ふとした瞬間に<br>気になってしまう。</h2>
   <ul class="scenes">
     <li class="shot shot--remove">
-      <img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/scene-remove-mono.jpg" alt="口紅を落とした唇を見て、悩んでいる女性">
+      <img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@b1aca14b7b85e09c227bf22f05cca3494aef7b89/assets/images/scene-remove-mono.jpg" alt="口紅を落とした唇を見て、悩んでいる女性">
       <p class="shot__label">口紅を落としたとき</p>
       <p class="shot__text"><span>唇のくすみや</span><span>黒ずみ、</span><span>輪郭の色ムラが</span><span>気になる</span></p>
       <svg class="shot__line" viewBox="0 0 260 24" aria-hidden="true"><path d="M4 20C60 8 160 4 256 3" fill="none" stroke="#c07a8f" stroke-width="3" stroke-linecap="round"/></svg>
     </li>
-    <li class="shot shot--apply">
-      <img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/scene-apply-mono.jpg" alt="新しい口紅を塗って、悩んでいる女性">
-      <p class="shot__label">新しい口紅を塗ったとき</p>
-      <p class="shot__text"><span>好きな色なのに、</span><span>思っていた発色と</span><span>少し違う</span></p>
+    <li class="shot shot--mirror">
+      <img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@b1aca14b7b85e09c227bf22f05cca3494aef7b89/assets/images/scene-mirror-mono.jpg" alt="鏡で唇を見て、悩んでいる女性">
+      <p class="shot__label">鏡で唇を見たとき</p>
+      <p class="shot__text"><span>縦じわが</span><span>気になったり、</span><span>冬は皮むけ</span><span>したり</span></p>
       <svg class="shot__line" viewBox="0 0 260 24" aria-hidden="true"><path d="M4 20C60 8 160 4 256 3" fill="none" stroke="#c07a8f" stroke-width="3" stroke-linecap="round"/></svg>
     </li>
-    <li class="shot shot--mirror">
-      <img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/scene-mirror.jpg" alt="鏡で唇を見て、悩んでいる女性">
-      <p class="shot__label">鏡で唇を見たとき</p>
-      <p class="shot__text"><span>縦じわが気になったり、</span><span>冬は皮むけしたり</span></p>
+    <li class="shot shot--apply">
+      <img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@b1aca14b7b85e09c227bf22f05cca3494aef7b89/assets/images/scene-apply-mono.jpg" alt="新しい口紅を塗って、悩んでいる女性">
+      <p class="shot__label">新しい口紅を塗ったとき</p>
+      <p class="shot__text"><span>好きな色なのに、</span><span>思っていた発色と</span><span>少し違う</span></p>
       <svg class="shot__line" viewBox="0 0 260 24" aria-hidden="true"><path d="M4 20C60 8 160 4 256 3" fill="none" stroke="#c07a8f" stroke-width="3" stroke-linecap="round"/></svg>
     </li>
   </ul>
@@ -518,7 +517,7 @@ p.edit{ margin-top:14px; }
     <p>そんな唇のお悩みも<br>A＋salonでお聞かせください。</p>
     <p>気になる色味や普段のお手入れ、<br>どんなふうになりたいか。<br>まずは、お話を伺うところから始めます。</p>
   </div>
-  <figure class="pic pic--portrait"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/counsel-1.jpg" alt="カウンセリングの様子"></figure>
+  <figure class="pic pic--portrait"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@b1aca14b7b85e09c227bf22f05cca3494aef7b89/assets/images/counsel-1.jpg" alt="カウンセリングの様子"></figure>
 </section>
 
 <!-- ========== 4．リップメラニンケアの紹介 ========== -->
@@ -562,7 +561,7 @@ p.edit{ margin-top:14px; }
   <h2 class="h2">施術例</h2>
   <figure class="case">
     <span class="slot__tag slot__tag--maker">メーカー提供の施術例</span>
-    <img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/lip-case-maker.jpg" alt="リップのBEFORE（上）とAFTER 2week（下）">
+    <img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@b1aca14b7b85e09c227bf22f05cca3494aef7b89/assets/images/lip-case-maker.jpg" alt="リップのBEFORE（上）とAFTER 2week（下）">
   </figure>
   <div class="case__note">
     <p>※掲載の写真は、1回の施術の症例</p>
@@ -574,7 +573,7 @@ p.edit{ margin-top:14px; }
 <!-- ========== 6．施術者紹介 ========== -->
 <section class="sec sec--rose" id="staff">
   <figure class="staff__photo">
-    <img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/goto-akemi.jpg" alt="A＋salon 後藤あけみ（ネイビーの制服姿で微笑む）">
+    <img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@b1aca14b7b85e09c227bf22f05cca3494aef7b89/assets/images/goto-akemi.jpg" alt="A＋salon 後藤あけみ（ネイビーの制服姿で微笑む）">
   </figure>
   <div class="text">
     <p>はじめまして。<br>宗像市で自宅サロン『A＋salon』を営んでいる、後藤あけみです。</p>
@@ -598,7 +597,7 @@ p.edit{ margin-top:14px; }
     <li class="steps__label"><span>ご予約の日</span></li>
     <li><span class="steps__no">1</span><div><h3>日程予約とお支払い</h3><p><span class="nb">ご希望の日時を選んで</span><span class="nb">ご予約</span><br><span class="nb">ご予約の日に、</span><span class="nb">オンラインで事前決済</span></p><p class="steps__note"><span class="nb">※施術のご予約は、</span><span class="nb"><strong>12月24日以降</strong>の</span><span class="nb">お日にちで</span><span class="nb">承ります。</span></p></div></li>
     <li class="steps__label"><span>施術当日</span></li>
-    <li><span class="steps__no">2</span><div><h3>カウンセリング</h3><p><span class="nb">気になるところや、</span><span class="nb">普段のお手入れ、</span><span class="nb">ご希望をお聞きして、</span><br><span class="nb">施術内容を説明</span></p><figure class="pic pic--step"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/counsel-2.jpg" alt="カウンセリングの様子"></figure></div></li>
+    <li><span class="steps__no">2</span><div><h3>カウンセリング</h3><p><span class="nb">気になるところや、</span><span class="nb">普段のお手入れ、</span><span class="nb">ご希望をお聞きして、</span><br><span class="nb">施術内容を説明</span></p><figure class="pic pic--step"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@b1aca14b7b85e09c227bf22f05cca3494aef7b89/assets/images/counsel-2.jpg" alt="カウンセリングの様子"></figure></div></li>
     <li><span class="steps__no">3</span><div><h3>施術前の写真撮影</h3><p><span class="nb">経過を確認するため、</span><span class="nb">唇周辺を撮影</span></p></div></li>
     <li><span class="steps__no">4</span><div><h3>リップメラニンケア</h3><p><span class="nb">唇を清潔に整え、</span><span class="nb">専用製品でケア。</span><span class="nb">施術後にも写真を撮影</span></p></div></li>
     <li><span class="steps__no">5</span><div><h3>ホームケアのご案内</h3><p><span class="nb">専用クリームの使い方と、</span><span class="nb">施術後の注意事項をお伝え</span></p></div></li>
@@ -620,7 +619,7 @@ p.edit{ margin-top:14px; }
   <div class="text text--after">
     <p><span class="nb">ご来店時には、</span><span class="nb">クリームの使い方や</span><span class="nb">残量も確認します。</span></p>
   </div>
-  <figure class="pic pic--cream"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/product-cream.png" alt="専用クリーム（2本）"><figcaption>専用クリーム</figcaption></figure>
+  <figure class="pic pic--cream"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@b1aca14b7b85e09c227bf22f05cca3494aef7b89/assets/images/product-cream.png" alt="専用クリーム（2本）"><figcaption>専用クリーム</figcaption></figure>
   <div class="why">
     <p class="why__title">専用クリームを使う理由</p>
     <ul>
@@ -711,7 +710,7 @@ p.edit{ margin-top:14px; }
 
 <!-- ========== 12．最後のご案内 ========== -->
 <section class="sec sec--rose closing">
-  <figure class="pic pic--wide"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/salon-flower.jpg" alt="サロンに飾られたお花"></figure>
+  <figure class="pic pic--wide"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@b1aca14b7b85e09c227bf22f05cca3494aef7b89/assets/images/salon-flower.jpg" alt="サロンに飾られたお花"></figure>
   <h2 class="h2">ずっと気になっていた唇のこと<br>ここで話してみませんか。</h2>
   <div class="text">
     <p>くすみや色ムラのこと。<br>自宅でのお手入れのこと。</p>
@@ -724,7 +723,7 @@ p.edit{ margin-top:14px; }
 
 <!-- ========== 13．サロン情報 ========== -->
 <footer class="salon">
-  <figure class="pic pic--wide pic--footer"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/salon-corner.jpg" alt="A＋salonのサロンの様子"></figure>
+  <figure class="pic pic--wide pic--footer"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@b1aca14b7b85e09c227bf22f05cca3494aef7b89/assets/images/salon-corner.jpg" alt="A＋salonのサロンの様子"></figure>
   <p class="salon__name">A＋salon</p>
   <p>福岡県宗像市</p>
   <a class="salon__map" href="https://maps.app.goo.gl/CYYyJB72FU1fugJw5?g_st=ic" target="_blank" rel="noopener">Googleマップで場所を見る</a>
