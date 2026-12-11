@@ -440,6 +440,12 @@ p.edit{ margin-top:14px; }
 .shot--apply .shot__text{ left:47.5%; top:31.5%; font-size:6.3cqw; }
 .shot--apply .shot__line{ left:50%; top:60%; width:44cqw; }
 .photo--mono img{ filter:grayscale(1) contrast(1.05); }
+
+.shot--mirror{ background:linear-gradient(180deg,#e7e7e7 0,#eeeeee 100%); }
+.shot--mirror img{ inset:auto 0 0 0; width:100%; height:auto; aspect-ratio:1/1; -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 24%); mask-image:linear-gradient(to bottom,transparent 0,#000 24%); }
+.shot--mirror .shot__label{ left:8%; top:8%; }
+.shot--mirror .shot__text{ left:8.5%; top:15.5%; font-size:5.9cqw; }
+.shot--mirror .shot__line{ left:8%; top:29.5%; width:44cqw; }
 </style>
 </head>
 <body>
@@ -487,9 +493,11 @@ p.edit{ margin-top:14px; }
       <p class="shot__text"><span>好きな色なのに、</span><span>思っていた発色と</span><span>少し違う</span></p>
       <svg class="shot__line" viewBox="0 0 260 24" aria-hidden="true"><path d="M4 20C60 8 160 4 256 3" fill="none" stroke="#c07a8f" stroke-width="3" stroke-linecap="round"/></svg>
     </li>
-    <li class="scene">
-      <figure class="photo photo--scene photo--mono"><img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/scene-mirror.jpg" alt="鏡で唇を見る女性"></figure>
-      <div><h3>鏡で唇を見たとき</h3><p>縦じわが気になったり、<br>冬は皮むけしたり</p></div>
+    <li class="shot shot--mirror">
+      <img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@29e334282559ca726ccfc682da60cd1f4dafb420/assets/images/scene-mirror.jpg" alt="鏡で唇を見て、悩んでいる女性">
+      <p class="shot__label">鏡で唇を見たとき</p>
+      <p class="shot__text"><span>縦じわが気になったり、</span><span>冬は皮むけしたり</span></p>
+      <svg class="shot__line" viewBox="0 0 260 24" aria-hidden="true"><path d="M4 20C60 8 160 4 256 3" fill="none" stroke="#c07a8f" stroke-width="3" stroke-linecap="round"/></svg>
     </li>
   </ul>
   <div class="wish">

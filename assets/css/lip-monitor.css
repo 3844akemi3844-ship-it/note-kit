@@ -420,3 +420,9 @@ p.edit{ margin-top:14px; }
 .shot--apply .shot__text{ left:47.5%; top:31.5%; font-size:6.3cqw; }
 .shot--apply .shot__line{ left:50%; top:60%; width:44cqw; }
 .photo--mono img{ filter:grayscale(1) contrast(1.05); }
+
+.shot--mirror{ background:linear-gradient(180deg,#e7e7e7 0,#eeeeee 100%); }
+.shot--mirror img{ inset:auto 0 0 0; width:100%; height:auto; aspect-ratio:1/1; -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 24%); mask-image:linear-gradient(to bottom,transparent 0,#000 24%); }
+.shot--mirror .shot__label{ left:8%; top:8%; }
+.shot--mirror .shot__text{ left:8.5%; top:15.5%; font-size:5.9cqw; }
+.shot--mirror .shot__line{ left:8%; top:29.5%; width:44cqw; }
