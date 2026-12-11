@@ -395,3 +395,12 @@ p.edit{ margin-top:14px; }
 .promo__info .promo__recruit em{ font-size:clamp(12.5px,3.6vw,14.5px); padding:2px 9px; }
 .promo__badge strong{ font-size:clamp(36px,11vw,48px); }
 .promo__badge span{ font-size:clamp(18px,5.6vw,24px); }
+
+/* 金額の文字：全体で字間をそろえ、少しつめる */
+.promo__was s,.promo__now b,.price__main,.price__main span,.price__normal s,.optional__main strong,.price__total strong,.fee__pair strong{
+  font-feature-settings:"palt" 1; letter-spacing:-.045em; font-variant-numeric:proportional-nums;
+}
+.promo__now b span,.price__main span + *{ letter-spacing:0; }
+.promo__now b{ letter-spacing:-.05em; }
+.promo__was s{ letter-spacing:-.04em; }
+.price__off{ margin-top:16px; }
