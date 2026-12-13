@@ -428,23 +428,26 @@ p.edit{ margin-top:14px; }
 /* ===== お悩みの場面：モノトーンで、悩みを深く ===== */
 .scenes{ display:block; }
 .shot{ position:relative; container-type:inline-size; border-radius:14px; overflow:hidden; margin-bottom:16px; background:#e8e8e8; box-shadow:0 8px 22px rgba(47,58,72,.14); }
-.shot img{ display:block; width:100%; height:auto; filter:grayscale(1) contrast(1.04); }
+.shot img{ display:block; width:100%; height:auto; }
 .shot__label{ position:absolute; background:#4a4a4a; color:#fff; font-family:var(--serif); font-weight:500; letter-spacing:.06em; padding:1.3cqw 2.6cqw; line-height:1.4; white-space:nowrap; }
 .shot__text{ position:absolute; font-family:var(--serif); font-weight:500; color:#3a3a3a; letter-spacing:.02em; text-shadow:0 0 12px rgba(255,255,255,.55); }
 .shot__text span{ display:block; white-space:nowrap; }
 .shot__line{ position:absolute; height:auto; }
+/* 文字の大きさは3枚そろえる */
+.shot__label{ font-size:3.5cqw; }
+.shot__text{ font-size:4.7cqw; line-height:1.75; }
 /* 口紅を落としたとき（1188×1324） */
-.shot--remove .shot__label{ left:57%; top:10.8%; font-size:3.4cqw; }
-.shot--remove .shot__text{ left:60.5%; top:20%; font-size:5.2cqw; line-height:1.55; }
-.shot--remove .shot__line{ left:69%; top:48.6%; width:27cqw; }
+.shot--remove .shot__label{ left:57%; top:10.8%; }
+.shot--remove .shot__text{ left:60.5%; top:19.6%; }
+.shot--remove .shot__line{ left:69%; top:49.6%; width:27cqw; }
 /* 鏡で唇を見たとき（1086×1448） */
-.shot--mirror .shot__label{ left:57%; top:12%; font-size:3.6cqw; }
-.shot--mirror .shot__text{ left:61.5%; top:19.4%; font-size:5cqw; line-height:1.7; }
-.shot--mirror .shot__line{ left:68%; top:46%; width:26cqw; }
+.shot--mirror .shot__label{ left:56%; top:12%; }
+.shot--mirror .shot__text{ left:59%; top:19.2%; }
+.shot--mirror .shot__line{ left:64%; top:40.6%; width:26cqw; }
 /* 新しい口紅を塗ったとき（1080×1348） */
-.shot--apply .shot__label{ left:47%; top:21.5%; font-size:3.9cqw; }
-.shot--apply .shot__text{ left:47.4%; top:32.4%; font-size:6.2cqw; line-height:1.8; }
-.shot--apply .shot__line{ left:49.5%; top:58.7%; width:42cqw; }
+.shot--apply .shot__label{ left:47%; top:21.5%; }
+.shot--apply .shot__text{ left:47.4%; top:31.6%; }
+.shot--apply .shot__line{ left:49.5%; top:55.2%; width:40cqw; }
 </style>
 </head>
 <body>
@@ -489,7 +492,7 @@ p.edit{ margin-top:14px; }
     <li class="shot shot--mirror">
       <img src="https://cdn.jsdelivr.net/gh/3844akemi3844-ship-it/note-kit@b1aca14b7b85e09c227bf22f05cca3494aef7b89/assets/images/scene-mirror-mono.jpg" alt="鏡で唇を見て、悩んでいる女性">
       <p class="shot__label">鏡で唇を見たとき</p>
-      <p class="shot__text"><span>縦じわが</span><span>気になったり、</span><span>冬は皮むけ</span><span>したり</span></p>
+      <p class="shot__text"><span>縦じわが</span><span>気になったり、</span><span>冬は皮むけしたり</span></p>
       <svg class="shot__line" viewBox="0 0 260 24" aria-hidden="true"><path d="M4 20C60 8 160 4 256 3" fill="none" stroke="#c07a8f" stroke-width="3" stroke-linecap="round"/></svg>
     </li>
     <li class="shot shot--apply">
