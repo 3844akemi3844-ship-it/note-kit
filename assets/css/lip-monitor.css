@@ -428,3 +428,8 @@ p.edit{ margin-top:14px; }
 .shot--apply .shot__label{ left:47%; top:21.5%; }
 .shot--apply .shot__text{ left:47.4%; top:31.6%; }
 .shot--apply .shot__line{ left:49.5%; top:55.2%; width:40cqw; }
+
+/* こだわり：オーナーのステッカー */
+.kodawari-wrap{ position:relative; margin-top:clamp(84px,24vw,104px); }
+.kodawari-wrap .kodawari li{ position:relative; z-index:1; }
+.kodawari__st{ position:absolute; z-index:0; right:10px; bottom:calc(100% - 22px); width:clamp(88px,26vw,108px); height:auto; pointer-events:none; }
