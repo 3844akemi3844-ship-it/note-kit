@@ -433,3 +433,7 @@ p.edit{ margin-top:14px; }
 .kodawari-wrap{ position:relative; margin-top:clamp(84px,24vw,104px); }
 .kodawari-wrap .kodawari li{ position:relative; z-index:1; }
 .kodawari__st{ position:absolute; z-index:0; right:10px; bottom:calc(100% - 22px); width:clamp(88px,26vw,108px); height:auto; pointer-events:none; }
+
+/* 予約ボタンの下：メニュー選択の案内 */
+.menunote{ margin:8px 6px 14px; font-size:12.5px; line-height:1.7; color:#4d5968; text-align:center; }
+.menunote strong{ color:var(--btn); font-weight:700; }
